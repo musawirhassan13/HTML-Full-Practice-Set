@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Online Learning Platform HTML Project">
+    <meta name="keywords" content="HTML, Learning, Courses">
+
+    <!-- Open Graph (for social sharing preview) -->
+    <meta property="og:title" content="Online Learning Platform">
+    <meta property="og:description" content="Learn HTML step by step">
+    <meta property="og:type" content="website">
+
+    <title>Online Learning Platform</title>
+
+    <!-- Base URL -->
+    <base href="https://example.com/" target="_blank">
+</head>
+
+<body>
+
+    <!-- NOSCRIPT -->
+    <noscript>
+        JavaScript is disabled in your browser.
+    </noscript>
+
+    <!-- HEADER -->
+    <header>
+        <h1 tabindex="1">CodeMaster Academy</h1>
+
+        <nav>
+            <a href="#courses" rel="noopener">Courses</a> |
+            <a href="#register">Register</a> |
+            <a href="#dashboard">Dashboard</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section>
+        <h2>Welcome to Online Learning</h2>
+        <p contenteditable="true">
+            Click here to edit this text (contenteditable example).
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- COURSES SECTION -->
+    <section id="courses">
+        <h2>Available Courses</h2>
+
+        <article data-level="beginner">
+            <h3>HTML Fundamentals</h3>
+            <p>Learn structure of web pages.</p>
+        </article>
+
+        <article data-level="intermediate">
+            <h3>CSS Styling</h3>
+            <p>Design beautiful websites.</p>
+        </article>
+
+        <article data-level="advanced">
+            <h3>JavaScript Basics</h3>
+            <p>Make websites interactive.</p>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- DASHBOARD SECTION -->
+    <section id="dashboard">
+        <h2>Student Dashboard</h2>
+
+        <p hidden>This is hidden text example.</p>
+
+        <label for="search">Search Course:</label>
+        <input type="search" id="search" placeholder="Search...">
+
+        <br><br>
+
+        <label>Choose Theme Color:</label>
+        <input type="color">
+
+        <br><br>
+
+        <label>Upload Assignment:</label>
+        <input type="file" multiple>
+
+        <br><br>
+
+        <label>Portfolio URL:</label>
+        <input type="url" placeholder="https://">
+
+        <br><br>
+
+        <label>Select Month:</label>
+        <input type="month">
+
+        <br><br>
+
+        <label>Select Week:</label>
+        <input type="week">
+    </section>
+
+    <hr>
+
+    <!-- REGISTRATION FORM -->
+    <section id="register">
+        <h2>Course Registration</h2>
+
+        <form action="/submit"
+              method="post"
+              enctype="multipart/form-data"
+              autocomplete="on">
+
+            <fieldset>
+                <legend>Account Information</legend>
+
+                <label for="username">Username:</label>
+                <input type="text"
+                       id="username"
+                       name="username"
+                       required
+                       autocomplete="username">
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password"
+                       id="password"
+                       name="password"
+                       required
+                       autocomplete="new-password">
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Course Selection</legend>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course">
+                    <optgroup label="Web Development">
+                        <option>HTML</option>
+                        <option>CSS</option>
+                    </optgroup>
+
+                    <optgroup label="Programming">
+                        <option>Python</option>
+                        <option>JavaScript</option>
+                    </optgroup>
+                </select>
+
+                <br><br>
+
+                <label>Preferred Learning Mode:</label>
+                <input type="radio" name="mode" value="online"> Online
+                <input type="radio" name="mode" value="offline"> Offline
+
+                <br><br>
+
+                <label>Select Interests:</label>
+                <input type="checkbox" name="interest" value="frontend"> Frontend
+                <input type="checkbox" name="interest" value="backend"> Backend
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="Register">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 CodeMaster Academy</p>
+        <a href="privacy.html" target="_self" rel="nofollow">Privacy Policy</a>
+    </footer>
+
+</body>
+</html>

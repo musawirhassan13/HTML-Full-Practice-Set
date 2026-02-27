@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<!-- Declares HTML5 document type -->
+
+<html lang="en">
+<!-- Root element of HTML document -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Character encoding -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes website responsive -->
+
+    <meta name="description" content="Complete HTML Practice File">
+    <!-- SEO description -->
+
+    <title>Complete HTML Practice</title>
+
+    <style>
+        /* Internal CSS for practice */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .highlight {
+            color: blue;
+        }
+        #main-heading {
+            color: darkred;
+        }
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADINGS ================= -->
+
+    <h1 id="main-heading">HTML Practice Set</h1>
+    <h2>Sub Heading</h2>
+    <h3>Smaller Heading</h3>
+    <h4>Level 4</h4>
+    <h5>Level 5</h5>
+    <h6>Level 6</h6>
+
+    <!-- ================= PARAGRAPH & FORMATTING ================= -->
+
+    <p>This is a <b>bold</b> text.</p>
+    <p>This is <strong>important</strong> text.</p>
+    <p>This is <i>italic</i> text.</p>
+    <p>This is <em>emphasized</em> text.</p>
+    <p>This is <mark>highlighted</mark> text.</p>
+    <p>This is <small>small</small> text.</p>
+    <p>This is <del>deleted</del> text.</p>
+    <p>This is <ins>inserted</ins> text.</p>
+    <p>Water formula is H<sub>2</sub>O</p>
+    <p>2<sup>2</sup> = 4</p>
+
+    <!-- ================= LINKS ================= -->
+
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+
+    <br><br>
+
+    <!-- ================= IMAGES ================= -->
+
+    <img src="https://via.placeholder.com/150" alt="Sample Image">
+
+    <!-- ================= LISTS ================= -->
+
+    <h2>Unordered List</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h2>Ordered List</h2>
+    <ol>
+        <li>Step One</li>
+        <li>Step Two</li>
+        <li>Step Three</li>
+    </ol>
+
+    <h2>Description List</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Structure of website</dd>
+    </dl>
+
+    <!-- ================= TABLE ================= -->
+
+    <h2>Table Example</h2>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+        </tr>
+        <tr>
+            <td>Ali</td>
+            <td>20</td>
+            <td>Web Dev</td>
+        </tr>
+        <tr>
+            <td>Sara</td>
+            <td>22</td>
+            <td>Data Science</td>
+        </tr>
+    </table>
+
+    <!-- ================= DIV & SPAN ================= -->
+
+    <div style="background-color: lightgray; padding: 10px;">
+        This is a block element (div).
+    </div>
+
+    <p>This is <span class="highlight">inline element (span)</span>.</p>
+
+    <!-- ================= SEMANTIC TAGS ================= -->
+
+    <header>
+        <h2>Website Header</h2>
+    </header>
+
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">About</a>
+    </nav>
+
+    <section>
+        <h3>Section Title</h3>
+        <p>Section content goes here.</p>
+    </section>
+
+    <article>
+        <h3>Article Title</h3>
+        <p>This is an article.</p>
+    </article>
+
+    <aside>
+        <p>Sidebar content</p>
+    </aside>
+
+    <footer>
+        <p>© 2026 HTML Practice</p>
+    </footer>
+
+    <!-- ================= MULTIMEDIA ================= -->
+
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h2>Video</h2>
+    <video width="320" height="240" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <!-- ================= IFRAME ================= -->
+
+    <h2>Iframe Example</h2>
+    <iframe src="https://www.example.com" width="400" height="200"></iframe>
+
+    <!-- ================= FORMS ================= -->
+
+    <h2>Form Example</h2>
+
+    <form action="#" method="post">
+
+        <!-- Text Input -->
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br><br>
+
+        <!-- Password -->
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+
+        <!-- Number -->
+        <label>Age:</label>
+        <input type="number" min="1" max="100">
+        <br><br>
+
+        <!-- Date -->
+        <label>Date:</label>
+        <input type="date">
+        <br><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        <!-- Checkbox -->
+        <label>Skills:</label>
+        <input type="checkbox" value="html"> HTML
+        <input type="checkbox" value="css"> CSS
+        <br><br>
+
+        <!-- Dropdown -->
+        <label>Course:</label>
+        <select>
+            <option>Web Development</option>
+            <option>Data Science</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea -->
+        <label>Message:</label><br>
+        <textarea rows="4" cols="30"></textarea>
+        <br><br>
+
+        <!-- Submit -->
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <!-- ================= HTML ENTITIES ================= -->
+
+    <p>Less than symbol: &lt;</p>
+    <p>Greater than symbol: &gt;</p>
+    <p>Copyright: &copy;</p>
+
+</body>
+</html>
